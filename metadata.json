@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Builder Helper",
+  "description": "An application to help users create well-structured and effective prompts for AI models like Gemini. It guides users through 6 key components of a good prompt: Task, Context, Examples, Persona, Format, and Tone.",
+  "requestFramePermissions": []
+}
